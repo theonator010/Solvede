@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-openai
+langchain-core
+python-dotenv
+pytesseract
+opencv-python-headless
+numpy
+Pillow
+openai
